@@ -1,0 +1,1 @@
+nodemon --watch .. %1
